@@ -58,8 +58,6 @@ The project demonstrates how a consistent design system, reusable components, an
 
 ## 🔗 Figma Prototype
 
-[View NovaPay – High-Fidelity UI Prototype](https://www.figma.com/make/6faxZ7P2Hd2bwpj8L3yUkU/High-Fidelity-UI-Prototype?t=neh1jYYV7M9O1ruW-1)
-
 [Open Fullscreen Prototype](https://www.figma.com/make/6faxZ7P2Hd2bwpj8L3yUkU/High-Fidelity-UI-Prototype?fullscreen=1&t=4bruWUHWr0RA0VAo-1&code-node-id=0-6)
 
 ## 🚀 Project Outcome
